@@ -26,7 +26,7 @@ const projects = [
     type: "TECHNICAL WRITING · RESEARCH",
     description: "Exploring how on-device AI moves from models to real systems: inference runtimes, hardware acceleration and the software layers connecting them.",
     details: ["OpenVINO", "ONNX Runtime", "NPU", "AI systems"],
-    href: "https://dev.to/",
+    href: "https://dev.to/abinashbordoloi/ai-pc-explained-is-it-really-ai-or-just-marketing-understanding-the-npu-behind-the-ai-revolution-hm5",
     link: "Read technical notes"
   }
 ];
@@ -183,8 +183,22 @@ export default function Portfolio2027() {
           </div>
         </section>
 
+
+        <section className="p27-recognition p27-wrap">
+          <div className="p27-index">06 / RECOGNITION</div>
+          <div className="p27-recognition-content">
+            <h2>Learning, contributing &amp; sharing.</h2>
+            <div className="p27-recognition-grid">
+              <article><span>01</span><h3>AWS + Intel AI/ML Scholarship</h3><p>Selected twice · 2022 &amp; 2023</p></article>
+              <article><span>02</span><h3>Azure AI Fundamentals</h3><p>Microsoft foundational certification</p></article>
+              <article><span>03</span><h3>Open-source participation</h3><p>GirlScript Summer of Code &amp; GitHub Octernship · 2023</p></article>
+              <article><span>04</span><h3>Community leadership</h3><p>AI/ML Lead · GDSC Gauhati University</p></article>
+            </div>
+          </div>
+        </section>
+
         <section className="p27-elsewhere p27-wrap">
-          <div className="p27-index">06 / ELSEWHERE</div>
+          <div className="p27-index">07 / ELSEWHERE</div>
           <div className="p27-elsewhere-content">
             <h2>Curiosity doesn’t stop at the commit.</h2>
             <p>I enjoy learning in public, sharing technical ideas and helping developer communities grow.</p>
@@ -197,7 +211,7 @@ export default function Portfolio2027() {
         </section>
 
         <section className="p27-contact p27-wrap" id="contact">
-          <span className="p27-eyebrow">07 / CONTACT</span>
+          <span className="p27-eyebrow">08 / CONTACT</span>
           <h2>Have a thoughtful problem to solve?</h2>
           <p>I’m always interested in conversations around software engineering, hardware systems and applied AI.</p>
           <a className="p27-button p27-button-light" href="mailto:abinashbordoloi07@gmail.com">Start a conversation <Arrow /></a>
