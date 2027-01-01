@@ -204,7 +204,7 @@ export default function Portfolio2027() {
             <p>I enjoy learning in public, sharing technical ideas and helping developer communities grow.</p>
             <div className="p27-link-list">
               <a href="https://www.linkedin.com/in/abinash-bordoloi/" target="_blank" rel="noreferrer">LinkedIn <Arrow /></a>
-              <a href="https://dev.to/" target="_blank" rel="noreferrer">Technical writing <Arrow /></a>
+              <a href="https://dev.to/abinashbordoloi/ai-pc-explained-is-it-really-ai-or-just-marketing-understanding-the-npu-behind-the-ai-revolution-hm5" target="_blank" rel="noreferrer">Technical writing <Arrow /></a>
               <a href="https://www.youtube.com/@TechInsightswithAbinash" target="_blank" rel="noreferrer">Tech Insights with Abinash <Arrow /></a>
             </div>
           </div>
